@@ -1,0 +1,10 @@
+{
+  "incident_type": "SSH_BRUTE_FORCE",
+  "severity": "HIGH",
+  "source_ip": "192.168.1.50",
+  "failed_attempts": 5,
+  "detected_at": "2026-06-28 00:51:13",
+  "recommended_action": "Block IP at firewall, investigate source",
+  "mitre_technique": "T1110 - Brute Force",
+  "status": "OPEN"
+}

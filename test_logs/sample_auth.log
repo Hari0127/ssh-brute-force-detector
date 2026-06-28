@@ -1,0 +1,25 @@
+mkdir test_logs
+cat > test_logs/sample_auth.log << 'EOF'
+Jun 26 10:00:01 server sshd[1001]: Failed password for root from 192.168.1.50 port 22 ssh2
+Jun 26 10:00:02 server sshd[1002]: Failed password for root from 192.168.1.50 port 22 ssh2
+Jun 26 10:00:03 server sshd[1003]: Failed password for root from 192.168.1.50 port 22 ssh2
+Jun 26 10:00:04 server sshd[1004]: Failed password for root from 192.168.1.50 port 22 ssh2
+Jun 26 10:00:05 server sshd[1005]: Failed password for root from 192.168.1.50 port 22 ssh2
+Jun 26 10:00:06 server sshd[1006]: Failed password for admin from 10.0.0.99 port 22 ssh2
+Jun 26 10:00:07 server sshd[1007]: Invalid user test from 10.0.0.99 port 22
+Jun 26 10:00:08 server sshd[1008]: Invalid user test from 10.0.0.99 port 22
+Jun 26 10:00:09 server sshd[1009]: Invalid user test from 10.0.0.99 port 22
+Jun 26 10:00:10 server sshd[1010]: Invalid user test from 10.0.0.99 port 22
+Jun 26 10:00:11 server sshd[1011]: Invalid user test from 10.0.0.99 port 22
+Jun 26 10:00:12 server sshd[1012]: Accepted password for john from 192.168.1.1 port 22 ssh2
+EOFJun 28 01:01:27 server sshd[1887]: Invalid user guest from 185.220.101.12 port 19755 ssh2
+Jun 28 01:01:29 server sshd[7729]: Failed password for invalid user user from 203.0.113.45 port 6010 ssh2
+Jun 28 01:01:32 server sshd[2302]: Invalid user centos from 104.248.0.5 port 20361 ssh2
+Jun 28 01:01:34 server sshd[3764]: Failed password for invalid user ubuntu from 192.0.2.88 port 18606 ssh2
+Jun 28 01:01:36 server sshd[7574]: Failed password for invalid user test from 104.248.0.5 port 42349 ssh2
+Jun 28 01:01:39 server sshd[5496]: Failed password for invalid user guest from 104.248.0.5 port 17316 ssh2
+Jun 28 01:01:41 server sshd[7047]: Failed password for invalid user user from 185.220.101.12 port 43661 ssh2
+Jun 28 01:01:43 server sshd[6265]: Invalid user centos from 104.248.0.5 port 26678 ssh2
+Jun 28 01:01:46 server sshd[7063]: Failed password for invalid user root from 203.0.113.45 port 24237 ssh2
+Jun 28 01:01:48 server sshd[7644]: Failed password for invalid user test from 45.33.22.11 port 30638 ssh2
+Jun 28 01:01:50 server sshd[9103]: Failed password for invalid user user from 203.0.113.45 port 53781 ssh2
