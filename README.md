@@ -81,81 +81,81 @@ python detector.py --version
 Basic Usage
 bash
 
-# Show help
+### Show help
 python detector.py --help
 
-# Test mode with sample logs
+### Test mode with sample logs
 python detector.py --test
 
-# Monitor real SSH logs (auto-detects OS and log location)
+### Monitor real SSH logs (auto-detects OS and log location)
 python detector.py
 
-# Monitor with custom threshold
+### Monitor with custom threshold
 python detector.py --threshold 3 --window 60
 
-# Enable auto-blocking
+### Enable auto-blocking
 python detector.py --block
 
-# Use custom log file
+### Use custom log file
 python detector.py --logfile /var/log/auth.log
 
-# Whitelist specific IPs
+### Whitelist specific IPs
 python detector.py --whitelist 192.168.1.1 10.0.0.1 172.16.0.1
 
-# Combine options
+### Combine options
 sudo python detector.py --threshold 3 --window 60 --block --whitelist 192.168.1.1
 
 Common Scenarios
 1. Testing the Tool
 bash
 
-# Test with sample logs
+### Test with sample logs
 python detector.py --test
 
-# Test with custom threshold
+### Test with custom threshold
 python detector.py --test --threshold 3
 
-# Test with custom sample log
+### Test with custom sample log
 python detector.py --test --logfile my_sample.log
 
 2. Production Monitoring (Linux)
 bash
 
-# Basic monitoring (alerts only)
+### Basic monitoring (alerts only)
 python detector.py
 
-# Monitoring with auto-blocking
+### Monitoring with auto-blocking
 sudo python detector.py --block
 
-# Monitoring with custom settings
+### Monitoring with custom settings
 sudo python detector.py --threshold 3 --window 60 --block
 
-# Run in background
+### Run in background
 nohup sudo python detector.py --block > detector.log 2>&1 &
 
 3. Production Monitoring (Windows)
 powershell
 
-# Basic monitoring (run as Administrator)
+### Basic monitoring (run as Administrator)
 python detector.py
 
-# Monitoring with auto-blocking (run as Administrator)
+### Monitoring with auto-blocking (run as Administrator)
 python detector.py --block
 
-# Run in background (using PowerShell)
+### Run in background (using PowerShell)
 Start-Job -ScriptBlock { python detector.py --block }
 
 4. Monitoring Multiple Servers
 bash
 
-# Via SSH
+### Via SSH
 ssh user@server1 'sudo python detector.py --block'
 ssh user@server2 'sudo python detector.py --block'
 
-# Using tmux/screen
+### Using tmux/screen
 tmux new-session -s ssh-monitor
 sudo python detector.py --block
-# Ctrl+B, D to detach
+### Ctrl+B, D to detach
 
 📖 Command Line Options
 Option	Description	Default
@@ -268,12 +268,12 @@ OS              : Windows
 🖥️ Platform Support
 Feature	        Linux	              Windows	             macOS
 Log Source	/var/log/auth.log	Event Log (Security)	/var/log/secure
-Real-time	✅ (file tail)	    ✅ (polling)	               ✅ (file tail)
+Real-time	✅ (file tail)	    ✅ (polling)	           ✅ (file tail)
 Auto-block	✅ (iptables)	    ✅ (Firewall)	           ❌
-Test Mode	✅	                ✅                       	✅
-Reports	    ✅	                ✅                           ✅
-Whitelist	✅                  	✅	                        ✅
-Custom Log	✅	                ✅                          	✅
+Test Mode	✅	                ✅                      	✅
+Reports	    ✅	                ✅                         ✅
+Whitelist	✅                 ✅	                        ✅
+Custom Log	✅	                ✅                         	✅
 
 OS-Specific Requirements
 Linux
@@ -449,14 +449,14 @@ Contributions are welcome! Here's how you can help:
 Development Setup
 bash
 
-# Clone the repo
+### Clone the repo
 git clone https://github.com/Hari0127/ssh-brute-force-detector.git
 cd ssh-brute-force-detector
 
-# Create sample logs for testing
+### Create sample logs for testing
 python detector.py --test  # Creates test_logs/sample_auth.log
 
-# Run tests
+### Run tests
 python detector.py --test --threshold 3
 
 Code Style
@@ -485,22 +485,22 @@ If you find this tool useful, please give it a ⭐ on GitHub!
 📝 Quick Reference Card
 bash
 
-# Basic Commands
+### Basic Commands
 python detector.py --help              # Show help
 python detector.py --version           # Show version
 python detector.py --test              # Test mode
 python detector.py                     # Monitor mode
 
-# Custom Settings
+### Custom Settings
 python detector.py --threshold 3       # Alert after 3 attempts
 python detector.py --window 60         # Check last 60 seconds
 python detector.py --block             # Enable auto-blocking
 python detector.py --logfile /custom/path/auth.log
 
-# Combined
+### Combined
 sudo python detector.py --threshold 3 --window 60 --block --whitelist 192.168.1.1
 
-# Background
+### Background
 nohup sudo python detector.py --block > detector.log 2>&1 &
 
 Made with ❤️ for the security community
